@@ -1,2 +1,2 @@
 print("Hello, World!")
-print("h2")
+print("This is a sample Python application.")
